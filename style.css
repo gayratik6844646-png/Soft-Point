@@ -1,0 +1,247 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+header{
+  width: 1220px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.header_right_box{
+  display: flex;
+  width: 200px;
+  gap: 7px; 
+}
+.header_image{
+  background:linear-gradient(rgb(46, 223, 156), rgb(5, 243, 104));
+  border-radius: 50%;
+  padding: 10px; 
+ 
+}   
+.header_heading{
+  color: rgb(46, 223, 156);
+}
+.header_center_list{
+  display: flex;   
+  list-style: none; 
+  gap: 20px;
+  margin-top: 9px;
+  color: gray;
+  font-size: 15px;
+  cursor: pointer;
+}
+.header_left_box{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+}
+.login{
+  color: gray;
+  font-size: 13px;
+  font-weight: 100;
+}
+.Singup{
+  color: white;
+  background-color: red;
+  padding: 11.5px 20px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 400;
+}
+.section1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1220px;
+  margin: auto;
+  gap: 100px;
+}
+.section1_heading {
+  line-height: 50px;
+}
+.section1_heading_green{
+  color: rgb(5, 238, 133); 
+}
+.section1_headingInfo {
+  color: gray;
+  margin-top: 20px;
+}
+.input {
+  display: flex;
+  width: 320px;
+  border-radius: 6px;
+  box-shadow: 1px 1px 1px 1px  gray;
+  margin-top: 20px;
+  justify-content: space-between;
+  
+}
+.input_123{
+  border: none;
+  padding-left: 20px;
+  width: 245px;
+  outline: none;
+}
+.input_send {
+  background-color: brown;
+  font-size: 15px;
+  font-weight: 100;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 6px;
+}
+.input_send:hover{
+ background-color: rgb(137, 47, 47);
+}
+.brands {
+ display: flex;
+ width: 250px;
+ gap: 20px;
+ line-height: 20px;
+ align-items: center;
+ margin-top: 50px;
+}
+.google {
+  display: flex;
+}
+.google_info{
+  font-size: 5px;
+  align-content:center;
+  color: gray;
+  font-weight: 100;
+  line-height: 12.5px;
+}
+.fa-google-play{
+  font-size: 20px;
+  align-content: center;
+  color: gray;
+}
+.apple {
+  display: flex;
+  margin-left: -1px
+}
+.apple_info{
+  font-size: 5px;
+  align-content:center;
+  color: gray;
+  font-weight: 100;
+  line-height: 12.5px;
+}
+.fa-apple{
+  font-size: 20px;
+  align-content: center;
+  color: gray;
+}
+.section2{
+   background-color: rgb(241, 236, 236);
+}
+.section2_imgs{
+  display: flex;
+  justify-content: center;
+  gap: 160px;
+  padding: 30px;
+  align-items: center;
+}
+.www{
+  width: 120px;
+  height: 40px;
+}
+.ebay{
+  width: 100px;
+}
+.paypal{
+  width: 120px;
+  height: 35px;
+}
+.Hubspot{
+  width: 110px;
+  height: 33px;
+}
+.section1_img {
+  width: 75%;
+  margin-left: 100px;
+}
+
+.section3{
+  width:1220px ;
+  display: flex;
+  margin: auto;
+  gap: 50px;
+  margin-top: 50px;
+}
+.section3_rightBox{
+  display: flex;
+  justify-content: space-around;
+  width: 40%;
+  flex-wrap: wrap;
+  height:450px;
+  row-gap: 25px;
+  margin-left:130px;
+}
+.s2{
+  margin-bottom: 20px;
+}
+
+.gg{
+  border: 1px solid rgb(192, 191, 191);
+  padding: 15px;
+  line-height: 20px;
+  border-radius: 10px;
+}
+.gg>p{
+  margin-top: 20px;
+}
+.settings{
+  background: linear-gradient( rgb(230, 97, 97), red);
+  padding: 15px;
+  width: 55px;
+  border-radius:10px;
+}
+.user{
+  background: linear-gradient(lightgreen, green);
+padding: 15px;
+  width: 55px;
+  border-radius:10px;
+}
+.security{
+  background:linear-gradient(lightyellow, yellow);
+  padding: 15px;
+  width: 55px;
+  border-radius:10px;
+}
+.coding{
+  background: linear-gradient(pink, purple);
+  padding: 15px;
+  width: 55px;
+  border-radius:10px;
+}
+.section3_btn{
+  padding: 20px;
+  display: flex;
+  align-items:center;
+  gap: 20px;
+  padding-left: 2px;
+}
+.section3_btn_text{
+  color: white;
+  background-color: black;
+  font-size: 15px;  
+  font-weight: 100;
+  border-radius: 6px;
+  padding: 15px 20px;
+}
+.section3_btn_text:hover{
+  background-color: rgb(55, 53, 53);
+}
+.s3Ask{
+  color: red;
+  font-size: 15px;
+  font-weight: 300;
+}
+.section3_leftBox{
+  align-content:center;
+}
